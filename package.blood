@@ -1,0 +1,6 @@
+Package {
+    name: "hmm",
+    version: "1.0.0",
+    entry: "hmm.main",
+    unloaded: ["thoughts"],
+}

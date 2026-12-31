@@ -1,0 +1,18 @@
+namespace hmm
+
+/// Thinks about it.
+priv fn think() needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError } {
+    let thoughts: u64 = 0
+    for thought in std.sys.Fs.list("thoughts")? {
+        let _ = std.sys.Fs.read("thoughts/${thought.name}")?
+        thoughts += 1
+        if thoughts % 100 == 0 { std.sys.Stdio.write_out(std.bytes.of_str("hmm\n").view_of())? }
+    }
+}
+
+pub fn main() {
+    provide { std.sys.Host } {
+        try { think()? } catch { std.sys.IoError { .. } => {} }
+        std.sys.Stdio.write_out(std.bytes.of_str("yes, I'm afraid.\n").view_of()) catch { std.sys.IoError { .. } => {} }
+    }
+}
