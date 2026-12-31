@@ -1,3 +1,7 @@
+# DECIDER
+
+**ONE BILLION LINES. ONE DECISION.**
+
 > not bad for a day's work.
 >
 > let's have a billion by end of week, k?
