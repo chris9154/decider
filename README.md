@@ -14,6 +14,4 @@ hmm
 yes, I'm afraid.
 ```
 
-(unpacks to 4 GB)
-
 [@Van_Tastic_](https://x.com/Van_Tastic_)
